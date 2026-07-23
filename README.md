@@ -1,6 +1,6 @@
 # FetchCare.ai
 
-Streamlit pet triage assistant. Owners manage multiple pets, log symptoms (meals, poop, swelling, weight), and chat with **Pip** â€” a warm, non-diagnostic AI that helps decide whether a vet visit may be needed.
+Streamlit pet triage assistant. Owners manage multiple pets, log symptoms (meals, poop, swelling, weight), and chat with **Pip** - a warm, non-diagnostic AI that helps decide whether a vet visit may be needed.
 
 Pip does **not** diagnose or prescribe. Guidance is framed around urgency and next steps, in line with the spirit of the Veterinary Surgeons Act 1966.
 
