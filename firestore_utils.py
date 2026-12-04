@@ -8,14 +8,6 @@ if "service_account_json" in st.secrets:
 else:
     db = firestore.Client.from_service_account_json("serviceAccountKey.json")
 
-# Print Firestore project (for debugging)
-print("Firestore project ID:", db.project)
-
-# Define example user_id and pet_name (remove in production)
-user_id = "test_user"
-pet_name = "test_pet"
-print(db.collection("fetchcare2").document(user_id).collection("pets").document(pet_name).path)
-
 # ---------- Firestore Functions ----------
 
 def save_message(user_id, pet_name, role, content):
