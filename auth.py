@@ -18,9 +18,6 @@ firebaseConfig = {
     "databaseURL": st.secrets.get("firebase_database_url", None)
 }
 
-# 🔍 DEBUG: Print API key to verify it's loading correctly
-st.write("DEBUG - Firebase API Key:", firebaseConfig["apiKey"])
-
 if not firebaseConfig["apiKey"]:  # fallback to .env if not on Streamlit
     load_dotenv()
     firebaseConfig = {
