@@ -58,8 +58,8 @@ def login_ui():
             try:
                 user = auth.create_user_with_email_and_password(email, password)
                 st.success("Account created! Please log in.")
-            except Exception as e:
-                st.error(f"Error creating account: {e}")
+            except Exception:
+                st.error("Error creating account. Please try again.")
     else:
         if st.button("Login"):
             try:
